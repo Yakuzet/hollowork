@@ -1,3 +1,5 @@
+###### Made with AI
+
 # HOLLOWORK
 
 ![HOLLOWORK](images/title.jpg)
@@ -22,7 +24,3 @@ HOLLOWORK is a horror shooter for Windows. You remember a war that was not yours
 For adults: graphic violence against machines, dismemberment, surgery, flashing lights.
 
 The game is not available to download yet.
-
----
-
-Made with AI.
